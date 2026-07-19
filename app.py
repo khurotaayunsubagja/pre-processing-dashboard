@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
-
+import os
+import sys
 # =====================================
 # CONFIG (Wajib di taruh paling atas!)
 # =====================================
